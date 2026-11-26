@@ -1,0 +1,6 @@
+# Track only study source files from this directory.
+*
+!/.gitignore
+!/README.md
+!/input_files.csv
+!/*.R
